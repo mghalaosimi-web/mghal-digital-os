@@ -67,6 +67,8 @@
 
 ![M.GH.AL Digital OS request workflow](docs/diagrams/request-workflow.svg)
 
+![M.GH.AL Digital OS Prisma data model](docs/diagrams/data-model.svg)
+
 **تنبيه:** مخطط Postiz موجود كمصدر Git submodule مثبت في `integrations/postiz`، ويُتحقق من commit والترخيص في CI. هذا لا يعني أن خدمات Postiz أو النشر الاجتماعي مفعّلة داخل Digital OS.
 
 ### 7. المكدس التقني
