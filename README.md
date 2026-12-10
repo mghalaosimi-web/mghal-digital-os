@@ -167,6 +167,8 @@ npx prisma validate
 ### 18. روابط المشروع والمطور
 
 - [المستودع](https://github.com/mghalaosimi-web/mghal-digital-os)
+- [M.GH.AL Digital Automation](https://github.com/mghalaosimi-web/mghal-digital-automation)
+- [M.GH.AL Content Studio](https://github.com/mghalaosimi-web/mghal-content-os)
 - [M.GH.AL GitHub](https://github.com/mghalaosimi-web)
 - [الموقع الشخصي الرسمي](https://mghalaosimi-web.vercel.app)
 - [LinkedIn](https://www.linkedin.com/in/mohammed-alaosimi-038155443/)
@@ -311,6 +313,8 @@ No standalone license for the M.GH.AL Digital OS application was confirmed in th
 ### 18. Project and Developer Links
 
 - [Repository](https://github.com/mghalaosimi-web/mghal-digital-os)
+- [M.GH.AL Digital Automation](https://github.com/mghalaosimi-web/mghal-digital-automation)
+- [M.GH.AL Content Studio](https://github.com/mghalaosimi-web/mghal-content-os)
 - [M.GH.AL GitHub](https://github.com/mghalaosimi-web)
 - [Official Portfolio](https://mghalaosimi-web.vercel.app)
 - [LinkedIn](https://www.linkedin.com/in/mohammed-alaosimi-038155443/)
