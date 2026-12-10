@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+<title id="title">Digital OS current architecture</title><desc id="desc">Verified source-level architecture: browser, Next.js UI and API, owner gate, Prisma PostgreSQL, Upstash Redis, AI provider, audit records, and separate pinned Postiz source.</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0L9 3L0 6Z" fill="#D4AF37"/></marker></defs>
+<rect width="1200" height="700" rx="22" fill="#0B1220"/><text x="55" y="58" fill="#D4AF37" font-size="28" font-family="Arial" font-weight="700">M.GH.AL DIGITAL OS — CURRENT SOURCE MAP</text>
+<g font-family="Arial" font-size="19" text-anchor="middle">
+<rect x="70" y="125" width="230" height="100" rx="16" fill="#172B4D" stroke="#D4AF37"/><text x="185" y="165" fill="#FFF">Browser</text><text x="185" y="195" fill="#C7D0DF" font-size="15">Owner-gated UI</text>
+<rect x="405" y="110" width="330" height="130" rx="16" fill="#172B4D" stroke="#D4AF37"/><text x="570" y="155" fill="#FFF">Next.js App Router</text><text x="570" y="187" fill="#C7D0DF" font-size="15">UI + API routes + Zod</text><text x="570" y="212" fill="#D4AF37" font-size="14">requireOwnerApi</text>
+<rect x="865" y="90" width="260" height="100" rx="16" fill="#172B4D" stroke="#D4AF37"/><text x="995" y="130" fill="#FFF">PostgreSQL</text><text x="995" y="160" fill="#C7D0DF" font-size="15">via Prisma ORM</text>
+<rect x="865" y="250" width="260" height="100" rx="16" fill="#172B4D" stroke="#D4AF37"/><text x="995" y="290" fill="#FFF">Upstash Redis</text><text x="995" y="320" fill="#C7D0DF" font-size="15">Login / AI rate limits</text>
+<rect x="405" y="320" width="330" height="100" rx="16" fill="#172B4D" stroke="#D4AF37"/><text x="570" y="360" fill="#FFF">OpenAI-compatible API</text><text x="570" y="390" fill="#C7D0DF" font-size="15">AI draft generation only</text>
+<rect x="405" y="500" width="330" height="95" rx="16" fill="#172B4D" stroke="#D4AF37"/><text x="570" y="540" fill="#FFF">AuditEvent</text><text x="570" y="570" fill="#C7D0DF" font-size="15">Supported mutations only</text>
+<rect x="865" y="500" width="260" height="95" rx="16" fill="#263247" stroke="#8A97A8" stroke-dasharray="8 6"/><text x="995" y="540" fill="#FFF">Postiz source</text><text x="995" y="570" fill="#C7D0DF" font-size="15">Pinned submodule — not runtime</text>
+</g>
+<g stroke="#D4AF37" stroke-width="3" fill="none" marker-end="url(#arrow)"><path d="M300 175H405"/><path d="M735 160H865"/><path d="M735 195C805 195 795 300 865 300"/><path d="M570 240V320"/><path d="M570 420V500"/></g>
+<text x="55" y="650" fill="#C7D0DF" font-family="Arial" font-size="16">Source-level diagram only. No background publisher, OAuth social connectors, or multi-user RBAC is represented as implemented.</text>
+</svg>
