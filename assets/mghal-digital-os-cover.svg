@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="520" viewBox="0 0 1600 520" role="img" aria-labelledby="title desc">
+<title id="title">M.GH.AL Digital OS</title><desc id="desc">Project cover using the M.GH.AL dark navy and gold identity.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B1220"/><stop offset="1" stop-color="#17243A"/></linearGradient><pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#D4AF37" stroke-opacity=".10"/></pattern></defs>
+<rect width="1600" height="520" rx="28" fill="url(#bg)"/><rect width="1600" height="520" rx="28" fill="url(#grid)"/>
+<circle cx="1320" cy="260" r="190" fill="none" stroke="#D4AF37" stroke-opacity=".18" stroke-width="2"/><circle cx="1320" cy="260" r="140" fill="none" stroke="#D4AF37" stroke-opacity=".28" stroke-width="2"/><circle cx="1320" cy="260" r="92" fill="#D4AF37" fill-opacity=".08" stroke="#D4AF37" stroke-width="2"/>
+<path d="M1245 260h150M1320 185v150" stroke="#D4AF37" stroke-opacity=".35" stroke-width="2"/><circle cx="1320" cy="260" r="10" fill="#D4AF37"/>
+<text x="110" y="135" fill="#D4AF37" font-family="Arial,sans-serif" font-size="30" letter-spacing="8">M.GH.AL ECOSYSTEM</text>
+<text x="110" y="250" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="82" font-weight="700">Digital OS</text>
+<text x="112" y="310" fill="#C7D0DF" font-family="Arial,sans-serif" font-size="28">Personal digital operations workspace</text>
+<rect x="112" y="370" width="390" height="2" fill="#D4AF37"/><text x="112" y="420" fill="#D4AF37" font-family="Arial,sans-serif" font-size="22" letter-spacing="3">FOUNDATION / IN DEVELOPMENT</text>
+<text x="1490" y="470" fill="#FFFFFF" fill-opacity=".55" text-anchor="end" font-family="Arial,sans-serif" font-size="18">MOHAMMED GHALEB ALAOSIMI</text></svg>
