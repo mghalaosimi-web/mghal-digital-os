@@ -2,12 +2,7 @@
   <img src="assets/mghal-digital-os-cover.svg" alt="M.GH.AL Digital OS — project cover" width="100%"/>
 </p>
 
-<p align="center">
-
-  ![Status](https://img.shields.io/badge/status-foundation%20%2F%20in%20development-D4AF37?style=flat-square)
-  ![Stack](https://img.shields.io/badge/stack-Next.js%20%7C%20Prisma%20%7C%20PostgreSQL-0B1220?style=flat-square)
-  ![Part of](https://img.shields.io/badge/M.GH.AL-Ecosystem-D4AF37?style=flat-square)
-</p>
+![Status](https://img.shields.io/badge/status-foundation%20%2F%20in%20development-D4AF37?style=flat-square) ![Stack](https://img.shields.io/badge/stack-Next.js%20%7C%20Prisma%20%7C%20PostgreSQL-0B1220?style=flat-square) ![Part of](https://img.shields.io/badge/M.GH.AL-Ecosystem-D4AF37?style=flat-square)
 
 [العربية](#العربية) · [English](#english)
 
