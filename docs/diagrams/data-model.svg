@@ -16,7 +16,7 @@
 <g><rect x="800" y="745" width="250" height="110" rx="12" fill="#172B4D" stroke="#D4AF37" stroke-width="2"/><text x="820" y="780" fill="#D4AF37" font-weight="700">AuditEvent</text><text x="820" y="813" fill="#FFF">workspaceId · actor · action</text><text x="820" y="838" fill="#C7D0DF" font-size="14">resource · metadata · createdAt</text></g>
 </g>
 <g stroke="#D4AF37" stroke-width="2.5" fill="none" marker-end="url(#arr)">
-<path d="M320 190H425"/><path d="M685 190H800"/><path d="M195 255V390"/><path d="M930 255V360"/><path d="M930 480V565"/><path d="M1050 420H1120"/><path d="M800 200C730 200 730 710 685 710"/><path d="M425 710H320"/><path d="M930 480V745"/><path d="M930 255C930 305 555 305 555 390"/>
+<path d="M320 190H425"/><path d="M685 190H800"/><path d="M195 255V390"/><path d="M930 255V360"/><path d="M930 480V565"/><path d="M1050 420H1120"/><path d="M800 220C700 280 450 600 320 710"/><path d="M320 710H425"/><path d="M930 480V745"/><path d="M930 255C930 305 555 305 555 390"/>
 </g>
 <text x="55" y="880" fill="#C7D0DF" font-family="Arial" font-size="15">Entity relationships are transcribed from prisma/schema.prisma; this diagram does not assert production migration state.</text>
 </svg>
